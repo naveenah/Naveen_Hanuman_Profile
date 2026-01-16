@@ -1,0 +1,7 @@
+{
+  "name": "Naveen Hanuman - Senior Software Engineer Portfolio",
+  "description": "Professional portfolio for Naveen Hanuman, a Senior Software Engineer with 17+ years of experience specializing in high-performance systems, computer vision, and AI-driven applications.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
